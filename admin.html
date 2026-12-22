@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Uz Technoking — Admin</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700&family=Manrope:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#F2F5FB;--ink:#0A1630;--mut:#51607F;--sf:#FFFFFF;--ln:#D5DDEE;--blue:#2F6BFF;--gold:#D99A00;--on:#FFFFFF;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0A1630;--ink:#EAF0FF;--mut:#9DB0D6;--sf:#10204A;--ln:#22366B;--gold:#F5B83D;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0A1630;--ink:#EAF0FF;--mut:#9DB0D6;--sf:#10204A;--ln:#22366B;--gold:#F5B83D;color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:radial-gradient(900px 480px at 85% -60px,color-mix(in srgb,var(--blue) 26%,transparent),transparent) no-repeat,radial-gradient(700px 400px at -10% 140px,color-mix(in srgb,var(--gold) 16%,transparent),transparent) no-repeat,var(--bg);color:var(--ink);font-family:"Manrope",system-ui,sans-serif;line-height:1.6}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+header{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:20px 0;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:10px;font-family:"Unbounded",system-ui,sans-serif;font-weight:700;color:var(--ink);text-decoration:none}
+.brand svg{width:28px;height:28px;color:var(--gold)}
+#own{display:flex;gap:8px;flex-wrap:wrap}
+h1{font-family:"Unbounded",system-ui,sans-serif;font-weight:700;font-size:clamp(2.4rem,9vw,5.2rem);line-height:1.02;letter-spacing:-.02em;margin:0 0 20px}
+h1 span{background:linear-gradient(90deg,var(--blue),#6ea0ff);-webkit-background-clip:text;background-clip:text;color:transparent}
+h1 i{font-style:normal;color:var(--gold)}
+h2{font-family:"Unbounded",system-ui,sans-serif;font-weight:500;font-size:clamp(1.4rem,4vw,2rem);margin:44px 0 18px}
+.hero{display:grid;grid-template-columns:1.15fr .85fr;gap:36px;align-items:center;padding:48px 0 8px}
+.art{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.art span{aspect-ratio:1;display:grid;place-items:center;border-radius:28px;background:var(--sf);border:1px solid var(--ln);box-shadow:0 24px 48px -28px color-mix(in srgb,var(--blue) 70%,transparent)}
+.art span:nth-child(2){transform:translateY(26px)}
+.art span:nth-child(3){transform:translateY(-6px)}
+.art span:nth-child(4){transform:translateY(20px)}
+.art svg{width:48%;height:48%;color:var(--blue)}
+.art .gd svg{color:var(--gold)}
+h2::before{content:"";display:inline-block;width:10px;height:1.1em;vertical-align:-.18em;margin-right:12px;border-radius:4px;background:var(--gold)}
+.lead{max-width:34em;font-size:1.1rem;color:var(--mut);margin:0 0 26px}
+.btn,button{font:inherit;font-weight:600;cursor:pointer;display:inline-block;background:var(--blue);color:var(--on);padding:12px 22px;border-radius:999px;border:0;text-decoration:none}
+.btn,button{transition:transform .15s,filter .15s,box-shadow .15s}
+.btn:hover,button:hover{filter:brightness(1.1);transform:translateY(-2px)}
+.btn:not(.o):not(.g),button:not(.o):not(.g):not(.chip){box-shadow:0 10px 26px -10px color-mix(in srgb,var(--blue) 75%,transparent)}
+.btn.o,button.o{background:transparent;color:var(--ink);border:1.5px solid var(--ln)}
+.btn.tg{background:#229ED9;color:#fff}
+.btn.ig{background:linear-gradient(45deg,#f58529,#dd2a7b,#8134af);color:#fff}
+.btn.g,button.g{background:var(--gold);color:#0A1630}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.chips{display:grid;grid-template-columns:repeat(6,1fr);gap:14px}
+.chip{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;text-align:center;background:var(--sf);color:var(--ink);border:1px solid var(--ln);padding:28px 14px;min-height:150px;border-radius:20px;font-weight:600;font-size:1.2rem}
+.chip svg{width:84px;height:84px;padding:14px;border-radius:24px;background:color-mix(in srgb,var(--blue) 14%,transparent);color:var(--blue)}
+.chip:hover{transform:translateY(-3px);border-color:var(--blue);box-shadow:0 16px 36px -20px color-mix(in srgb,var(--blue) 70%,transparent)}
+.chip.on{border-color:var(--blue);box-shadow:inset 0 0 0 1px var(--blue);background:color-mix(in srgb,var(--blue) 10%,var(--sf))}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:14px}
+.card{background:var(--sf);border:1px solid var(--ln);border-radius:14px;overflow:hidden;text-decoration:none;color:var(--ink);display:flex;flex-direction:column}
+.card{transition:transform .2s,box-shadow .2s,border-color .2s}
+.card:hover{border-color:var(--blue);transform:translateY(-4px);box-shadow:0 20px 40px -20px color-mix(in srgb,var(--blue) 65%,transparent)}
+.pic{aspect-ratio:4/3;background:var(--bg);display:grid;place-items:center;overflow:hidden}
+.pic img{width:100%;height:100%;object-fit:cover}
+.pic svg{width:30%;height:30%;color:var(--blue);opacity:.7}
+.cb{padding:14px 16px}
+.pr{font-family:"Unbounded",system-ui,sans-serif;font-weight:500;color:var(--blue);margin:0}
+.cb b{display:block}
+.cb small,.cat{color:var(--mut)}
+.sec{display:flex;align-items:center;gap:12px;font-family:"Unbounded",system-ui,sans-serif;font-weight:500;font-size:1.25rem;margin:30px 0 14px}
+.sec svg{width:34px;height:34px;color:var(--blue)}
+.cw{display:flex;flex-direction:column;gap:8px}
+.cw button{padding:10px 16px}
+.ci svg{width:44px;height:44px;color:var(--blue)}
+.cw .btn{text-align:center;padding:10px 16px}
+.empty{border:1.5px dashed var(--ln);border-radius:14px;padding:40px 20px;text-align:center;color:var(--mut)}
+.det{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:12px}
+.det .pic{border-radius:16px;border:1px solid var(--ln)}
+.det h1{font-size:clamp(1.6rem,5vw,2.6rem);margin:4px 0 10px}
+.btns{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0}
+.meta{list-style:none;padding:0;margin:0;color:var(--mut)}
+.meta li{padding:8px 0;border-top:1px solid var(--ln)}
+.meta a{color:var(--ink);font-weight:600}
+.contact{margin:56px 0 0;padding:32px;border:1px solid var(--ln);border-radius:24px;background:var(--sf)}
+dialog{background:var(--sf);color:var(--ink);border:1px solid var(--ln);border-radius:16px;width:min(440px,92vw);padding:22px}
+dialog::backdrop{background:rgba(5,10,25,.6)}
+dialog label{display:block;font-weight:600;margin:10px 0}
+dialog input,dialog select,dialog textarea{display:block;width:100%;margin-top:4px;font:inherit;padding:10px;border-radius:10px;border:1px solid var(--ln);background:var(--bg);color:var(--ink)}
+#msg{color:var(--mut);min-height:1.5em}
+footer{padding:28px 0 32px;color:var(--mut);font-size:.9rem}
+@media (max-width:760px){.det{grid-template-columns:1fr}.hero{grid-template-columns:1fr;padding-top:24px}.art{grid-template-columns:repeat(4,1fr)}.art span:nth-child(n){transform:none;border-radius:18px}.contact{padding:22px}.chips{grid-template-columns:repeat(3,1fr);gap:10px}.chip{padding:14px 4px;min-height:104px;gap:8px;font-size:.88rem;border-radius:16px}.chip svg{width:54px;height:54px;padding:10px;border-radius:16px}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<meta name="robots" content="noindex,nofollow">
+<style>.row{display:grid;grid-template-columns:64px 1fr auto;gap:12px;align-items:center;background:var(--sf);border:1px solid var(--ln);border-radius:14px;padding:10px;margin-bottom:10px}.row img,.row .ph{width:64px;height:64px;object-fit:cover;border-radius:10px;background:var(--bg)}#toast{display:none;position:fixed;left:50%;transform:translateX(-50%);bottom:calc(20px + env(safe-area-inset-bottom,0px));background:var(--ink);color:var(--bg);padding:12px 20px;border-radius:12px;z-index:9}@media(max-width:600px){.row{grid-template-columns:64px 1fr}.row .btns{grid-column:1/-1}}</style>
+<div class="wrap">
+<header><span class="brand">Uz Technoking · Admin</span></header>
+<main id="app"></main>
+</div>
+<dialog id="dlg"></dialog><div id="toast"></div>
+<script src="products.js"></script>
+<script>
+const CATS=[["proj","Proyektor"],["tvbox","TV box"],["mouse","Sichqoncha"],["kbd","Klaviatura"],["head","Naushnik"],["wifi","Wi-Fi (SIM-kartali)"],["pad","Sega o’yinlari"],["wpad","Joystick"],["cable","Simlar"],["hdmi","HDMI"],["mega","Megafon"]];
+const $=s=>document.querySelector(s);
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const catName=id=>(CATS.find(c=>c[0]===id)||CATS[0])[1];
+const hash=s=>{let a=5381,b=52711;for(const ch of "ut|"+s){a=(a*33)^ch.charCodeAt(0);b=(b*31+ch.charCodeAt(0))|0}return (a>>>0).toString(36)+(b>>>0).toString(36)};
+const ls={get(k){try{return localStorage.getItem(k)}catch(e){return null}},set(k,v){try{localStorage.setItem(k,v);return true}catch(e){return false}}};
+let W=null,dirty=false;
+(function init(){
+  let w=null;try{w=JSON.parse(ls.get("ut_work")||"null")}catch(e){}
+  W=w||window.PRODUCTS||{products:[],contact:{tg:"",ig:""}};W.products=W.products||[];W.contact=W.contact||{tg:"",ig:""};
+})();
+function save(){dirty=true;if(!ls.set("ut_work",JSON.stringify(W)))toast("Brauzer xotirasi to’ldi. Tezroq “Yuklab olish” ni bosing.");render()}
+function toast(t){const m=$("#toast");m.textContent=t;m.style.display="block";clearTimeout(toast.t);toast.t=setTimeout(()=>m.style.display="none",4000)}
+function gate(){
+  const has=ls.get("ut_pw");
+  $("#app").innerHTML='<div class="empty" style="max-width:420px;margin:40px auto;text-align:left"><h2 style="margin-top:0">'+(has?"Kirish":"Parol o’rnating")+'</h2><label style="display:block;font-weight:600">Parol'+(has?"":" (kamida 6 belgi)")+'<input id="pw" type="password" style="display:block;width:100%;margin:6px 0 14px;font:inherit;padding:10px;border-radius:10px;border:1px solid var(--ln);background:var(--bg);color:var(--ink)"></label><button id="go">'+(has?"Kirish":"Saqlash")+'</button><p id="gm" style="color:var(--mut)"></p></div>';
+  $("#go").onclick=()=>{const v=$("#pw").value;if(has){if(hash(v)===has)render();else $("#gm").textContent="Parol noto’g’ri."}else{if(v.length<6){$("#gm").textContent="Parol juda qisqa.";return}ls.set("ut_pw",hash(v));render()}};
+  $("#pw").onkeydown=e=>{if(e.key==="Enter")$("#go").click()};
+}
+function render(){
+  let h='<div class="btns" style="margin-top:0"><button class="g" id="add">＋ Mahsulot qo’shish</button><button class="o" id="set">Telegram / Instagram</button><button id="dl">Yuklab olish (products.js)</button><label class="btn o" style="cursor:pointer">products.js yuklash<input id="up" type="file" accept=".js,.json" hidden></label></div>';
+  h+='<p style="color:var(--mut)">'+(dirty?"<b>O’zgarishlar bor.</b> Saytga chiqarish uchun “Yuklab olish” ni bosing va olingan products.js faylini hostingdagi eskisining o’rniga yuklang.":"Mahsulotlarni o’zgartirgach “Yuklab olish” ni bosing.")+'</p>';
+  h+=W.products.length?"":'<div class="empty">Hozircha mahsulot yo’q.</div>';
+  W.products.forEach(p=>{h+='<div class="row">'+(p.img?'<img src="'+esc(p.img)+'" alt="">':'<div class="ph"></div>')+'<div><b>'+esc(p.name)+'</b><br><small style="color:var(--mut)">'+esc(p.price||"narx yo’q")+" · "+catName(p.cat)+'</small></div><div class="btns" style="margin:0"><button class="g" data-ed="'+p.id+'">Tahrirlash</button><button class="o" data-del="'+p.id+'">O’chirish</button></div></div>'});
+  $("#app").innerHTML=h;
+}
+function dlg(html){const d=$("#dlg");d.innerHTML=html;d.showModal();$("#no").onclick=()=>d.close();return d}
+function readImg(f){return new Promise((ok,no)=>{const r=new FileReader();r.onerror=no;r.onload=()=>{const im=new Image();im.onerror=no;im.onload=()=>{const k=Math.min(1,900/Math.max(im.width,im.height)),c=document.createElement("canvas");c.width=Math.round(im.width*k);c.height=Math.round(im.height*k);c.getContext("2d").drawImage(im,0,0,c.width,c.height);ok(c.toDataURL("image/jpeg",.8))};im.src=r.result};r.readAsDataURL(f)})}
+function form(p){
+  const n=!p;p=p||{name:"",price:"",cat:"proj",desc:"",img:""};
+  dlg('<h3 style="margin-top:0">'+(n?"Yangi mahsulot":"Mahsulotni tahrirlash")+'</h3><label>Nomi<input id="fn" value="'+esc(p.name)+'"></label><label>Narxi<input id="fp" value="'+esc(p.price||"")+'" placeholder="masalan, 250 000 so’m"></label><label>Toifa<select id="fc">'+CATS.map(c=>'<option value="'+c[0]+'"'+(c[0]===p.cat?" selected":"")+">"+c[1]+"</option>").join("")+'</select></label><label>Ma’lumot<textarea id="fd" rows="3">'+esc(p.desc||"")+'</textarea></label><label>Rasm'+(p.img?" (yangisini tanlasangiz almashadi)":"")+'<input id="fi" type="file" accept="image/*"></label><p id="msg"></p><button id="ok">Saqlash</button> <button class="o" id="no">Bekor qilish</button>');
+  $("#ok").onclick=async()=>{
+    const name=$("#fn").value.trim(),m=$("#msg");if(!name){m.textContent="Nomini yozing.";return}
+    try{m.textContent="Saqlanmoqda...";const f=$("#fi").files[0];if(f)p.img=await readImg(f);
+      p.name=name;p.price=$("#fp").value.trim();p.cat=$("#fc").value;p.desc=$("#fd").value.trim();
+      if(n){p.id="p"+Date.now().toString(36);W.products.unshift(p)}
+      $("#dlg").close();save()}catch(e){m.textContent="Xatolik: "+(e&&e.message||e)}
+  };
+}
+function settings(){
+  dlg('<h3 style="margin-top:0">Telegram va Instagram</h3><label>Telegram username<input id="ft" placeholder="username (probelsiz)" value="'+esc(W.contact.tg||"")+'"></label><label>Instagram username<input id="fg" placeholder="username" value="'+esc(W.contact.ig||"")+'"></label><button id="ok">Saqlash</button> <button class="o" id="no">Bekor qilish</button>');
+  $("#ok").onclick=()=>{W.contact.tg=$("#ft").value.trim();W.contact.ig=$("#fg").value.trim();$("#dlg").close();save()};
+}
+function download(){
+  const b=new Blob(["window.PRODUCTS="+JSON.stringify(W,null,1)+";\n"],{type:"text/javascript"}),a=document.createElement("a");
+  a.href=URL.createObjectURL(b);a.download="products.js";document.body.appendChild(a);a.click();a.remove();dirty=false;render();toast("products.js yuklab olindi.");
+}
+document.addEventListener("click",e=>{
+  const t=e.target.closest("#add,#set,#dl,[data-ed],[data-del]");if(!t)return;
+  if(t.id==="add")form();else if(t.id==="set")settings();else if(t.id==="dl")download();
+  else if(t.dataset.ed)form(W.products.find(x=>x.id===t.dataset.ed));
+  else if(t.dataset.del){if(!t.dataset.sure){t.dataset.sure="1";t.textContent="Aniq o’chirilsinmi?";return}W.products=W.products.filter(x=>x.id!==t.dataset.del);save()}
+});
+document.addEventListener("change",e=>{
+  if(e.target.id!=="up")return;const f=e.target.files[0];if(!f)return;const r=new FileReader();
+  r.onload=()=>{try{const m=String(r.result).match(/=\s*(\{[\s\S]*\})\s*;?\s*$/);W=JSON.parse(m?m[1]:r.result);W.products=W.products||[];W.contact=W.contact||{tg:"",ig:""};save();toast("Fayl yuklandi.")}catch(x){toast("Fayl o’qilmadi.")}};r.readAsText(f);
+});
+window.addEventListener("beforeunload",e=>{if(dirty){e.preventDefault();e.returnValue=""}});
+gate();
+</script>
+</body>
+</html>

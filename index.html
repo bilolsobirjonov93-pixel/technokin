@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Uz Technoking: proyektor, TV box, Wi-Fi, Sega o’yinlari, klaviatura, naushnik va boshqa kompyuter qurilmalari. O’rikzor bozori, Center Mobile.">
+<title>Uz Technoking — kompyuter qurilmalari</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700&family=Manrope:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#F2F5FB;--ink:#0A1630;--mut:#51607F;--sf:#FFFFFF;--ln:#D5DDEE;--blue:#2F6BFF;--gold:#D99A00;--on:#FFFFFF;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0A1630;--ink:#EAF0FF;--mut:#9DB0D6;--sf:#10204A;--ln:#22366B;--gold:#F5B83D;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0A1630;--ink:#EAF0FF;--mut:#9DB0D6;--sf:#10204A;--ln:#22366B;--gold:#F5B83D;color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:radial-gradient(900px 480px at 85% -60px,color-mix(in srgb,var(--blue) 26%,transparent),transparent) no-repeat,radial-gradient(700px 400px at -10% 140px,color-mix(in srgb,var(--gold) 16%,transparent),transparent) no-repeat,var(--bg);color:var(--ink);font-family:"Manrope",system-ui,sans-serif;line-height:1.6}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+header{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:20px 0;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:10px;font-family:"Unbounded",system-ui,sans-serif;font-weight:700;color:var(--ink);text-decoration:none}
+.brand svg{width:28px;height:28px;color:var(--gold)}
+#own{display:flex;gap:8px;flex-wrap:wrap}
+h1{font-family:"Unbounded",system-ui,sans-serif;font-weight:700;font-size:clamp(2.4rem,9vw,5.2rem);line-height:1.02;letter-spacing:-.02em;margin:0 0 20px}
+h1 span{background:linear-gradient(90deg,var(--blue),#6ea0ff);-webkit-background-clip:text;background-clip:text;color:transparent}
+h1 i{font-style:normal;color:var(--gold)}
+h2{font-family:"Unbounded",system-ui,sans-serif;font-weight:500;font-size:clamp(1.4rem,4vw,2rem);margin:44px 0 18px}
+.hero{display:grid;grid-template-columns:1.15fr .85fr;gap:36px;align-items:center;padding:48px 0 8px}
+.art{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.art span{aspect-ratio:1;display:grid;place-items:center;border-radius:28px;background:var(--sf);border:1px solid var(--ln);box-shadow:0 24px 48px -28px color-mix(in srgb,var(--blue) 70%,transparent)}
+.art span:nth-child(2){transform:translateY(26px)}
+.art span:nth-child(3){transform:translateY(-6px)}
+.art span:nth-child(4){transform:translateY(20px)}
+.art svg{width:48%;height:48%;color:var(--blue)}
+.art .gd svg{color:var(--gold)}
+h2::before{content:"";display:inline-block;width:10px;height:1.1em;vertical-align:-.18em;margin-right:12px;border-radius:4px;background:var(--gold)}
+.lead{max-width:34em;font-size:1.1rem;color:var(--mut);margin:0 0 26px}
+.btn,button{font:inherit;font-weight:600;cursor:pointer;display:inline-block;background:var(--blue);color:var(--on);padding:12px 22px;border-radius:999px;border:0;text-decoration:none}
+.btn,button{transition:transform .15s,filter .15s,box-shadow .15s}
+.btn:hover,button:hover{filter:brightness(1.1);transform:translateY(-2px)}
+.btn:not(.o):not(.g),button:not(.o):not(.g):not(.chip){box-shadow:0 10px 26px -10px color-mix(in srgb,var(--blue) 75%,transparent)}
+.btn.o,button.o{background:transparent;color:var(--ink);border:1.5px solid var(--ln)}
+.btn.tg{background:#229ED9;color:#fff}
+.btn.ig{background:linear-gradient(45deg,#f58529,#dd2a7b,#8134af);color:#fff}
+.btn.g,button.g{background:var(--gold);color:#0A1630}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.chips{display:grid;grid-template-columns:repeat(6,1fr);gap:14px}
+.chip{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;text-align:center;background:var(--sf);color:var(--ink);border:1px solid var(--ln);padding:28px 14px;min-height:150px;border-radius:20px;font-weight:600;font-size:1.2rem}
+.chip svg{width:84px;height:84px;padding:14px;border-radius:24px;background:color-mix(in srgb,var(--blue) 14%,transparent);color:var(--blue)}
+.chip:hover{transform:translateY(-3px);border-color:var(--blue);box-shadow:0 16px 36px -20px color-mix(in srgb,var(--blue) 70%,transparent)}
+.chip.on{border-color:var(--blue);box-shadow:inset 0 0 0 1px var(--blue);background:color-mix(in srgb,var(--blue) 10%,var(--sf))}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:14px}
+.card{background:var(--sf);border:1px solid var(--ln);border-radius:14px;overflow:hidden;text-decoration:none;color:var(--ink);display:flex;flex-direction:column}
+.card{transition:transform .2s,box-shadow .2s,border-color .2s}
+.card:hover{border-color:var(--blue);transform:translateY(-4px);box-shadow:0 20px 40px -20px color-mix(in srgb,var(--blue) 65%,transparent)}
+.pic{aspect-ratio:4/3;background:var(--bg);display:grid;place-items:center;overflow:hidden}
+.pic img{width:100%;height:100%;object-fit:cover}
+.pic svg{width:30%;height:30%;color:var(--blue);opacity:.7}
+.cb{padding:14px 16px}
+.pr{font-family:"Unbounded",system-ui,sans-serif;font-weight:500;color:var(--blue);margin:0}
+.cb b{display:block}
+.cb small,.cat{color:var(--mut)}
+.sec{display:flex;align-items:center;gap:12px;font-family:"Unbounded",system-ui,sans-serif;font-weight:500;font-size:1.25rem;margin:30px 0 14px}
+.sec svg{width:34px;height:34px;color:var(--blue)}
+.cw{display:flex;flex-direction:column;gap:8px}
+.cw button{padding:10px 16px}
+.ci svg{width:44px;height:44px;color:var(--blue)}
+.cw .btn{text-align:center;padding:10px 16px}
+.empty{border:1.5px dashed var(--ln);border-radius:14px;padding:40px 20px;text-align:center;color:var(--mut)}
+.det{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:12px}
+.det .pic{border-radius:16px;border:1px solid var(--ln)}
+.det h1{font-size:clamp(1.6rem,5vw,2.6rem);margin:4px 0 10px}
+.btns{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0}
+.meta{list-style:none;padding:0;margin:0;color:var(--mut)}
+.meta li{padding:8px 0;border-top:1px solid var(--ln)}
+.meta a{color:var(--ink);font-weight:600}
+.contact{margin:56px 0 0;padding:32px;border:1px solid var(--ln);border-radius:24px;background:var(--sf)}
+dialog{background:var(--sf);color:var(--ink);border:1px solid var(--ln);border-radius:16px;width:min(440px,92vw);padding:22px}
+dialog::backdrop{background:rgba(5,10,25,.6)}
+dialog label{display:block;font-weight:600;margin:10px 0}
+dialog input,dialog select,dialog textarea{display:block;width:100%;margin-top:4px;font:inherit;padding:10px;border-radius:10px;border:1px solid var(--ln);background:var(--bg);color:var(--ink)}
+#msg{color:var(--mut);min-height:1.5em}
+footer{padding:28px 0 32px;color:var(--mut);font-size:.9rem}
+@media (max-width:760px){.det{grid-template-columns:1fr}.hero{grid-template-columns:1fr;padding-top:24px}.art{grid-template-columns:repeat(4,1fr)}.art span:nth-child(n){transform:none;border-radius:18px}.contact{padding:22px}.chips{grid-template-columns:repeat(3,1fr);gap:10px}.chip{padding:14px 4px;min-height:104px;gap:8px;font-size:.88rem;border-radius:16px}.chip svg{width:54px;height:54px;padding:10px;border-radius:16px}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="crown" viewBox="0 0 48 48"><path d="M6 34 10 14l8 10 6-14 6 14 8-10 4 20z" fill="currentColor"></path><rect x="8" y="38" width="32" height="4" rx="2" fill="currentColor"></rect></symbol>
+<symbol id="tvbox" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="16" width="40" height="16" rx="4"></rect><circle cx="13" cy="24" r="1.5" fill="currentColor"></circle><path d="M21 24h16"></path></symbol>
+<symbol id="proj" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="14" width="40" height="20" rx="5"></rect><circle cx="32" cy="24" r="6"></circle><path d="M10 21h8M12 34v5M36 34v5"></path></symbol>
+<symbol id="mouse" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><rect x="13" y="5" width="22" height="38" rx="11"></rect><path d="M24 5v14M13 19h22"></path></symbol>
+<symbol id="kbd" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="12" width="40" height="24" rx="4"></rect><path d="M11 20h2m5 0h2m5 0h2m5 0h2m5 0h2M13 28h22"></path></symbol>
+<symbol id="head" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M8 30v-6a16 16 0 0 1 32 0v6"></path><rect x="6" y="28" width="9" height="13" rx="3"></rect><rect x="33" y="28" width="9" height="13" rx="3"></rect></symbol>
+<symbol id="wifi" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19q19-16 38 0M11 26q13-11 26 0M17 33q7-6 14 0"></path><circle cx="24" cy="40" r="2" fill="currentColor"></circle></symbol>
+<symbol id="pad" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="13" width="40" height="22" rx="11"></rect><path d="M14 24h8M18 20v8"></path><circle cx="32" cy="22" r="2"></circle><circle cx="38" cy="27" r="2"></circle></symbol>
+<symbol id="wpad" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="22" width="36" height="18" rx="9"></rect><path d="M14 31h8M18 27v8"></path><circle cx="30" cy="30" r="1.8"></circle><circle cx="36" cy="33" r="1.8"></circle><path d="M24 22v-5c0-7-12-5-12-11"></path><rect x="7" y="2" width="10" height="5" rx="1.5"></rect></symbol>
+<symbol id="cable" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="34" width="9" height="9" rx="2"></rect><rect x="35" y="5" width="9" height="9" rx="2"></rect><path d="M8 34C8 18 24 40 24 24S40 30 40 14"></path></symbol>
+<symbol id="hdmi" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 15h38v10l-6 9H11l-6-9z"></path><path d="M14 22h20"></path></symbol>
+<symbol id="mega" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19h9l21-11v32L14 29H5z"></path><path d="M40 18q4 6 0 12M15 29l2 11"></path></symbol>
+</defs></svg>
+<div class="wrap">
+<header><a class="brand" href="#"><svg aria-hidden="true"><use href="#crown"/></svg>Uz Technoking</a></header>
+<main id="app"></main>
+<footer>© Uz Technoking</footer>
+</div>
+<script src="products.js"></script>
+<script>
+const D=window.PRODUCTS||{};D.products=D.products||[];D.contact=D.contact||{tg:"",ig:""};
+const CATS=[["proj","Proyektor"],["tvbox","TV box"],["mouse","Sichqoncha"],["kbd","Klaviatura"],["head","Naushnik"],["wifi","Wi-Fi (SIM-kartali)"],["pad","Sega o’yinlari"],["wpad","Joystick"],["cable","Simlar"],["hdmi","HDMI"],["mega","Megafon"]];
+const PHONE="+998770176365",PHONE_T="+998 77 017 63 65",ADDR="O’rikzor bozori, Center Mobile";
+const MAP="https://www.google.com/maps/search/?api=1&query="+encodeURIComponent("Orikzor bozori Center Mobile Tashkent");
+const $=s=>document.querySelector(s);
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const ic=id=>'<svg aria-hidden="true"><use href="#'+id+'"/></svg>';
+const catOf=id=>CATS.find(c=>c[0]===id)||CATS[0];
+const mk=(v,b)=>{v=(v||"").trim();return !v?"":/^https?:\/\//i.test(v)?v:b+encodeURIComponent(v.replace(/^@/,"").replace(/\s+/g,""));};
+const tgUrl=()=>mk(D.contact.tg,"https://t.me/"),igUrl=()=>mk(D.contact.ig,"https://instagram.com/");
+function links(){
+  let h='<a class="btn" href="tel:'+PHONE+'">Qo’ng’iroq qilish</a>';
+  if(tgUrl())h+='<a class="btn tg" href="'+esc(tgUrl())+'" target="_blank" rel="noopener">Telegram</a>';
+  if(igUrl())h+='<a class="btn ig" href="'+esc(igUrl())+'" target="_blank" rel="noopener">Instagram</a>';
+  return h+'<a class="btn o" href="'+MAP+'" target="_blank" rel="noopener">Lokatsiya</a>';
+}
+function meta(){
+  let h='<li>Telefon: <a href="tel:'+PHONE+'">'+PHONE_T+'</a></li><li>Manzil: '+ADDR+'</li>';
+  if(D.contact.tg)h+='<li>Telegram: <a href="'+esc(tgUrl())+'" target="_blank" rel="noopener">'+esc(D.contact.tg)+'</a></li>';
+  if(D.contact.ig)h+='<li>Instagram: <a href="'+esc(igUrl())+'" target="_blank" rel="noopener">'+esc(D.contact.ig)+'</a></li>';
+  return '<ul class="meta">'+h+'</ul>';
+}
+function pic(p){return '<div class="pic">'+(p.img?'<img src="'+esc(p.img)+'" alt="'+esc(p.name)+'">':ic(catOf(p.cat)[0]))+'</div>';}
+function card(p){return '<div class="cw"><a class="card" href="#p-'+p.id+'">'+pic(p)+'<div class="cb"><p class="pr">'+esc(p.price||"Narxi so’rang")+'</p><b>'+esc(p.name)+'</b></div></a><a class="btn" href="tel:'+PHONE+'">Qo’ng’iroq qilish</a></div>';}
+function groups(list){let h="";CATS.forEach(c=>{const l=list.filter(p=>p.cat===c[0]);if(l.length)h+='<h3 class="sec">'+ic(c[0])+c[1]+'</h3><div class="grid">'+l.map(card).join("")+'</div>';});return h;}
+function contact(){return '<section class="contact"><h2 style="margin-top:0">Aloqa</h2>'+meta()+'<div class="btns">'+links()+'</div></section>';}
+function home(){
+  let h='<section class="hero"><div><h1>Uz<br><span>Techno</span><i>king</i></h1><p class="lead">Kompyuter qurilmalari va uy texnikasi bir joyda: TV box, proyektor, Wi-Fi, Sega o’yinlari va boshqa aksessuarlar.</p><a class="btn" href="tel:'+PHONE+'">Qo’ng’iroq qilish</a></div><div class="art" aria-hidden="true"><span>'+ic("proj")+'</span><span>'+ic("tvbox")+'</span><span>'+ic("head")+'</span><span class="gd">'+ic("wpad")+'</span></div></section>';
+  h+='<h2>Mahsulotlar</h2><div class="chips"><button class="chip" data-cat="">Barchasi</button>'+CATS.map(c=>'<button class="chip" data-cat="'+c[0]+'">'+ic(c[0])+c[1]+'</button>').join("")+'</div><div style="height:18px"></div>';
+  h+=D.products.length?groups(D.products):'<div class="empty">Mahsulotlar tez orada qo’shiladi.</div>';
+  return h+contact();
+}
+function catpage(k){
+  const all=k==="all",c=all?null:CATS.find(x=>x[0]===k);
+  if(!all&&!c)return home();
+  const list=D.products.filter(p=>all||p.cat===k);
+  let h='<a class="btn o" href="#" style="margin-top:8px">← Orqaga</a><h2 style="display:flex;align-items:center;gap:14px">'+(all?'Barcha mahsulotlar':'<span class="ci">'+ic(k)+'</span>'+c[1])+'</h2>';
+  h+=!list.length?'<div class="empty">Bu toifadagi mahsulotlar tez orada qo’shiladi.</div>':all?groups(list):'<div class="grid">'+list.map(card).join("")+'</div>';
+  return h+contact();
+}
+function detail(p){
+  return '<a class="btn o" href="#" style="margin-top:8px">← Orqaga</a><div class="det">'+pic(p)+'<div><span class="cat">'+catOf(p.cat)[1]+'</span><h1>'+esc(p.name)+'</h1><p class="pr" style="font-size:1.5rem">'+esc(p.price||"Narxi so’rang")+'</p><p>'+esc(p.desc||"").replace(/\n/g,"<br>")+'</p><div class="btns">'+links()+'</div>'+meta()+'</div></div>';
+}
+function render(){
+  const h=location.hash,id=h.startsWith("#p-")?h.slice(3):"",p=D.products.find(x=>x.id===id);
+  const cp=h.startsWith("#c-")?h.slice(3):h==="#barchasi"?"all":"";
+  $("#app").innerHTML=p?detail(p):cp?catpage(cp):home();
+  if(p||cp)window.scrollTo(0,0);
+}
+document.addEventListener("click",e=>{const t=e.target.closest("[data-cat]");if(t)location.hash=t.dataset.cat?"c-"+t.dataset.cat:"barchasi";});
+window.addEventListener("hashchange",render);
+render();
+</script>
+</body>
+</html>
